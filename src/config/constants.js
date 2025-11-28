@@ -1,0 +1,69 @@
+// Performance thresholds in milliseconds
+const PERFORMANCE_THRESHOLDS = {
+  MEDIUM: 500,
+  HIGH: 1000,
+  CRITICAL: 2000,
+};
+
+// Error rate thresholds in percentage
+const ERROR_RATE_THRESHOLDS = {
+  MEDIUM: 5,
+  HIGH: 10,
+  CRITICAL: 15,
+};
+
+// Cost calculation rates
+const COST_RATES = {
+  PER_REQUEST: 0.0001,
+  PER_MS_EXECUTION: 0.000002,
+  MEMORY: {
+    SMALL: 0.00001, // 0-1KB
+    MEDIUM: 0.00005, // 1-10KB
+    LARGE: 0.0001, // 10KB+
+  },
+};
+
+// Caching analysis criteria
+const CACHING_CRITERIA = {
+  MIN_REQUESTS: 100,
+  MIN_GET_PERCENTAGE: 80,
+  MAX_ERROR_RATE: 2,
+};
+
+// Anomaly detection thresholds
+const ANOMALY_THRESHOLDS = {
+  REQUEST_SPIKE_MULTIPLIER: 3,
+  RESPONSE_TIME_DEGRADATION: 2,
+  ERROR_CLUSTER_COUNT: 10,
+  ERROR_CLUSTER_WINDOW_MINUTES: 5,
+  UNUSUAL_USER_PERCENTAGE: 50,
+};
+
+// Rate limiting defaults
+const RATE_LIMITS = {
+  PER_USER: {
+    REQUESTS_PER_MINUTE: 100,
+    REQUESTS_PER_HOUR: 1000,
+  },
+  PER_ENDPOINT: {
+    REQUESTS_PER_MINUTE: 500,
+    REQUESTS_PER_HOUR: 5000,
+  },
+};
+
+// HTTP status codes
+const STATUS_CODES = {
+  SUCCESS_MIN: 200,
+  SUCCESS_MAX: 299,
+  ERROR_MIN: 400,
+};
+
+module.exports = {
+  PERFORMANCE_THRESHOLDS,
+  ERROR_RATE_THRESHOLDS,
+  COST_RATES,
+  CACHING_CRITERIA,
+  ANOMALY_THRESHOLDS,
+  RATE_LIMITS,
+  STATUS_CODES,
+};
