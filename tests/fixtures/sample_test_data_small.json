@@ -1,0 +1,1642 @@
+[
+  {
+    "timestamp": "2025-01-15T10:00:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_001",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:01:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_002",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:02:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_003",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:03:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_004",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:04:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_005",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:05:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_006",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:06:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_007",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:07:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_008",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:08:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_009",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:09:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_010",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:10:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_011",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:11:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_012",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:12:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_013",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:13:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_014",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:14:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_015",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:15:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_016",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:16:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_017",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:17:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_018",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:18:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_019",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:19:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_020",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:20:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_021",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:21:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_022",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:22:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_023",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:23:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_024",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:24:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_025",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:25:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_026",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:26:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_027",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:27:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_028",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:28:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_029",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:29:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_030",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:30:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_031",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:31:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_032",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:32:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_033",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:33:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_034",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:34:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_035",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:35:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_036",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:36:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_037",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:37:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_038",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:38:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_039",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:39:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_040",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:40:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_041",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:41:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_042",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:42:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_043",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:43:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_044",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:44:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_045",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:45:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_046",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:46:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_047",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:47:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_048",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:48:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_049",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:49:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_050",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:50:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_051",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:51:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_052",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:52:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_053",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:53:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_054",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:54:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_055",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:55:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_056",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:56:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_057",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:57:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_058",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:58:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_059",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:59:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_060",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:00:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_061",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:01:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_062",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:02:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_063",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:03:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_064",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:04:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_065",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:05:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_066",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:06:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_067",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:07:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_068",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:08:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_069",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:09:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_070",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:10:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_071",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:11:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_072",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:12:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_073",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:13:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_074",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:14:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_075",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:15:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_076",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:16:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_077",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:17:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_078",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:18:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_079",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:19:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_080",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:20:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_081",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:21:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_082",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:22:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_083",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:23:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_084",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:24:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_085",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:25:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_086",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:26:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_087",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:27:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_088",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:28:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_089",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:29:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_090",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:30:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_091",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:31:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_092",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:32:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_093",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:33:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_094",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:34:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_095",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:35:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_096",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:36:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_097",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:37:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_098",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:38:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_099",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:39:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_100",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:40:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_101",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:41:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_102",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:42:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_103",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:43:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_104",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:44:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_105",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:45:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_106",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:46:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_107",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:47:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_108",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:48:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_109",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:49:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_110",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:50:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_111",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:51:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_112",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:52:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_113",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:53:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_114",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:54:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_115",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:55:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_116",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:56:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_117",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:57:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_118",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:58:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_119",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T11:59:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_120",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:00:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_121",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:01:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_122",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:02:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_123",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:03:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_124",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:04:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_125",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:05:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_126",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:06:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_127",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:07:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_128",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:08:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_129",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:09:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_130",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:10:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_131",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:11:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_132",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:12:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_133",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:13:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_134",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:14:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_135",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:15:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_136",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:16:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_137",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:17:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_138",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:18:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_139",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:19:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_140",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:20:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_141",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:21:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_142",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:22:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_143",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:23:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_144",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:24:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_145",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:25:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_146",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:26:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_147",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:27:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_148",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:28:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_149",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T12:29:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 120,
+    "status_code": 200,
+    "user_id": "user_150",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:01:30Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 145,
+    "status_code": 200,
+    "user_id": "user_002",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:02:15Z",
+    "endpoint": "/api/payments",
+    "method": "POST",
+    "response_time_ms": 850,
+    "status_code": 200,
+    "user_id": "user_001",
+    "request_size_bytes": 2048,
+    "response_size_bytes": 512
+  },
+  {
+    "timestamp": "2025-01-15T10:03:45Z",
+    "endpoint": "/api/reports",
+    "method": "GET",
+    "response_time_ms": 2100,
+    "status_code": 200,
+    "user_id": "user_003",
+    "request_size_bytes": 512,
+    "response_size_bytes": 15360
+  },
+  {
+    "timestamp": "2025-01-15T10:04:20Z",
+    "endpoint": "/api/payments",
+    "method": "POST",
+    "response_time_ms": 920,
+    "status_code": 500,
+    "user_id": "user_002",
+    "request_size_bytes": 2048,
+    "response_size_bytes": 256
+  },
+  {
+    "timestamp": "2025-01-15T10:05:10Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 98,
+    "status_code": 200,
+    "user_id": "user_001",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:06:30Z",
+    "endpoint": "/api/search",
+    "method": "GET",
+    "response_time_ms": 450,
+    "status_code": 200,
+    "user_id": "user_003",
+    "request_size_bytes": 1024,
+    "response_size_bytes": 8192
+  },
+  {
+    "timestamp": "2025-01-15T10:07:15Z",
+    "endpoint": "/api/users",
+    "method": "POST",
+    "response_time_ms": 280,
+    "status_code": 201,
+    "user_id": "user_004",
+    "request_size_bytes": 512,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:08:00Z",
+    "endpoint": "/api/payments",
+    "method": "POST",
+    "response_time_ms": 1100,
+    "status_code": 500,
+    "user_id": "user_002",
+    "request_size_bytes": 2048,
+    "response_size_bytes": 256
+  },
+  {
+    "timestamp": "2025-01-15T10:09:45Z",
+    "endpoint": "/api/reports",
+    "method": "GET",
+    "response_time_ms": 1950,
+    "status_code": 200,
+    "user_id": "user_001",
+    "request_size_bytes": 512,
+    "response_size_bytes": 14336
+  },
+  {
+    "timestamp": "2025-01-15T10:10:20Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 110,
+    "status_code": 200,
+    "user_id": "user_002",
+    "request_size_bytes": 256,
+    "response_size_bytes": 1024
+  },
+  {
+    "timestamp": "2025-01-15T10:11:30Z",
+    "endpoint": "/api/search",
+    "method": "GET",
+    "response_time_ms": 520,
+    "status_code": 200,
+    "user_id": "user_003",
+    "request_size_bytes": 1024,
+    "response_size_bytes": 9216
+  },
+  {
+    "timestamp": "2025-01-15T10:12:00Z",
+    "endpoint": "/api/users",
+    "method": "GET",
+    "response_time_ms": 135,
+    "status_code": 404,
+    "user_id": "user_004",
+    "request_size_bytes": 256,
+    "response_size_bytes": 128
+  },
+  {
+    "timestamp": "2025-01-15T10:13:15Z",
+    "endpoint": "/api/payments",
+    "method": "POST",
+    "response_time_ms": 780,
+    "status_code": 200,
+    "user_id": "user_001",
+    "request_size_bytes": 2048,
+    "response_size_bytes": 512
+  },
+  {
+    "timestamp": "2025-01-15T10:14:45Z",
+    "endpoint": "/api/reports",
+    "method": "GET",
+    "response_time_ms": 2250,
+    "status_code": 200,
+    "user_id": "user_002",
+    "request_size_bytes": 512,
+    "response_size_bytes": 16384
+  }
+]
